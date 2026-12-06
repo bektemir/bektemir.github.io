@@ -12,6 +12,8 @@ Live address (once published): **https://bektemir.github.io**
 | `styles.css` | Design. Colours for light and dark mode are the variables at the top. |
 | `photo.jpg` | Headshot (square, 720 px). |
 | `papers/` | PDFs of the working papers linked from the site. |
+| `Ysmailov_CV.pdf` | Public CV, rebuilt by `update_cv.sh`. |
+| `update_cv.sh` | Rebuilds the public CV from your LaTeX source (and optionally publishes it). |
 | `llms.txt` | Plain-text summary of the site for AI assistants (the emerging `llms.txt` convention). |
 | `sitemap.xml`, `robots.txt` | Help search engines find and index the site. |
 | `favicon.svg` | Browser-tab icon. |
@@ -52,9 +54,21 @@ Ask Claude Code, e.g. "add my new paper to the website" or "move the non-compete
 - **Every update:** change "Last updated" in the footer and `<lastmod>` in `sitemap.xml`.
 - Then commit and push; GitHub Pages republishes within a minute.
 
+## Updating the CV
+
+The CV on the site (`Ysmailov_CV.pdf`) is the public version of your LaTeX CV: NU email only, no phone, no references, no teaching ratings. It is built from `cv/academic-cv-public.tex`, which loads `cv/academic-cv.tex` with the public switch on, so you only ever edit `academic-cv.tex`.
+
+After editing your CV, run in this folder:
+
+```bash
+./update_cv.sh --push
+```
+
+That rebuilds the public PDF, copies it here, and publishes it. Without `--push` it only rebuilds and copies.
+
 ## Not on the site yet (by choice)
 
-CV PDF, references, news section. Add a CV later by putting a public version (no personal phone number) at `cv.pdf` and adding a "CV" button to the links row in the intro.
+References and a news section.
 
 ## Preview locally
 

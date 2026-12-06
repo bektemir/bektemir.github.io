@@ -260,6 +260,8 @@ main {
   list-style: none;
 }
 
+.links .wide { grid-column: 1 / -1; }
+
 .btn {
   display: flex;
   align-items: center;
