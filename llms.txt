@@ -1,0 +1,32 @@
+# Bektemir Ysmailov
+
+> Assistant Professor of Finance at Nazarbayev University Graduate School of Business (Astana, Kazakhstan), and a visiting scholar at Duke University's Fuqua School of Business (intermittently, 2022–2026). Research on corporate liquidity, payout policy, capital structure, corporate governance, and generative AI in finance. Ph.D. in Finance, University of Nebraska–Lincoln (2020). CFA charterholder.
+
+Contact: bektemir.ysmailov@nu.edu.kz
+
+## Featured working paper
+
+- [GenAI-Based Index of Financial Constraints](https://bektemir.github.io/papers/Ysmailov_GenAI_FC_Index.pdf): Solo-authored. Applies a large language model to the MD&A sections of 10-K filings to classify each firm's external financing difficulty on an ordered scale (the GenAI FC Index). The index carries information distinct from accounting- and text-based constraint measures, and it consistently outperforms benchmark text-based measures in explaining firms' equity recycling and dividend decisions. SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5902082
+
+## Revise and resubmit
+
+- [Non-Compete Agreements and Capital Structure Decisions](https://bektemir.github.io/papers/Ysmailov_Non_Compete_Agreements.pdf): Solo-authored; R&R at International Review of Financial Analysis. Using a stacked difference-in-differences design around state reforms that strengthen non-compete enforceability, finds that affected firms cut book leverage by 2.1–2.3 percentage points, concentrated in short-term debt and among firms closer to financial distress, consistent with managerial career concerns. Semifinalist, Best Paper in Corporate Finance, FMA Annual Meeting.
+
+## Publications
+
+- [Strategic Cash Portfolio Management in the Face of Policy Uncertainty: Evidence from U.S. Firms](https://doi.org/10.1016/j.jcorpfin.2026.103012): With Julian Atanassov and Gabriele Lattanzio. Journal of Corporate Finance 99 (2026), 103012. Firms shift their cash portfolios from marketable securities toward safer, more liquid assets when policy uncertainty rises. Finalist, Best Conference Paper, FMARC.
+- [Do Managers Cater to Investors' Demand for Income?](https://doi.org/10.1108/RCF-01-2025-0002): Solo-authored. Review of Corporate Finance 6(2) (2026), 163–199. The apparent link between low interest rates and dividend payment disappears once risk is controlled for, challenging the reaching-for-income channel of catering theory.
+- [Costly External Finance and Corporate Investment: The Role of Marketable Securities](https://doi.org/10.1016/j.frl.2025.107751): Solo-authored. Finance Research Letters 83 (2025), 107751. During the global financial crisis, firms holding more of their cash in marketable securities cut investment more, especially those reliant on external capital.
+- [Interest Rates, Cash and Short-Term Investments](https://doi.org/10.1016/j.jbankfin.2021.106225): Solo-authored. Journal of Banking & Finance 132 (2021), 106225. Documents a two-level demand for liquidity: interest rates lower total liquid assets and shift the mix from cash toward short-term investments. Outstanding Doctoral Student Paper, Southern Finance Association.
+
+## Teaching
+
+- Nazarbayev University: Fintech (MSF, developed), Special Topics in Corporate Finance (MBA & MSF, developed), Corporate Governance (MBA & MSF, developed), Corporate Finance (Executive MBA, MBA, MSF).
+- Executive education: FinTech Innovations and Challenges: Kazakhstan Perspective (Kellogg–HKUST Executive MBA, 2026); Fintech for Wealth Management (Asia Pacific Bank, 2026).
+- Excellence in Teaching Award, Nazarbayev University MSF (Class of 2026; finalist, Class of 2023).
+
+## Profiles
+
+- Google Scholar: https://scholar.google.com/citations?user=8gz3BmIAAAAJ
+- SSRN: https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=1621430
+- LinkedIn: https://www.linkedin.com/in/bektemir/

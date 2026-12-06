@@ -1,0 +1,11 @@
+# Never publish these
+github-recovery-codes.txt
+*recovery*
+*.env
+.DS_Store
+
+# Original upload; the site uses photo.jpg
+unnamed.jpg
+
+# Local tooling
+.claude/
