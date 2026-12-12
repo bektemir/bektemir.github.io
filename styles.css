@@ -343,6 +343,7 @@ main {
   font-size: .92rem;
   color: var(--muted);
 }
+.meta .venue { color: var(--text); font-weight: 500; }
 
 .award {
   display: inline-block;
@@ -392,7 +393,16 @@ main {
   margin-bottom: 8px;
 }
 
-.featured .paper-title { font-size: 1.55rem; line-height: 1.25; }
+.featured .paper-title { font-size: 1.95rem; line-height: 1.2; letter-spacing: -.012em; }
+
+/* Plain-language summary shown in place of the full abstract */
+.summary {
+  margin-top: 14px;
+  font-family: var(--serif);
+  font-size: 1.16rem;
+  line-height: 1.55;
+  color: var(--text);
+}
 
 .abstract {
   margin-top: 16px;
@@ -436,6 +446,18 @@ main {
 }
 .act:hover { color: var(--accent); border-color: var(--accent); text-decoration: none; }
 .act-strong { color: var(--accent); border-color: color-mix(in srgb, var(--accent) 35%, var(--rule)); }
+
+/* Filled call to action (featured paper) */
+.act-primary {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--bg);
+  font-weight: 600;
+}
+.act-primary span { font-weight: 500; opacity: .8; margin-left: 4px; }
+.act-primary:hover { background: var(--accent-hover); border-color: var(--accent-hover); color: var(--bg); }
+.featured .actions { margin-top: 18px; }
+.featured .act { height: 34px; padding: 0 14px; font-size: .84rem; border-radius: 8px; }
 
 .toggle { display: none; }
 .js .toggle { display: inline-flex; }
@@ -605,7 +627,8 @@ address { font-style: normal; color: var(--text); line-height: 1.6; }
   .bio { font-size: 1.12rem; }
 
   .featured { padding: 22px 20px; border-radius: 12px; }
-  .featured .paper-title { font-size: 1.35rem; }
+  .featured .paper-title { font-size: 1.55rem; }
+  .summary { font-size: 1.08rem; }
   .contact { grid-template-columns: 1fr; }
   .dev { margin-left: 0; }
   .footer { flex-direction: column; gap: 4px; }
