@@ -313,11 +313,11 @@ main {
 .group {
   margin: 44px 0 4px;
   font-family: var(--sans);
-  font-size: .76rem;
+  font-size: .8rem;
   font-weight: 600;
   letter-spacing: .09em;
   text-transform: uppercase;
-  color: var(--faint);
+  color: var(--accent);
 }
 
 /* ---------- Papers ---------- */
@@ -570,11 +570,11 @@ main {
 }
 .label {
   margin-bottom: 4px;
-  font-size: .74rem;
+  font-size: .76rem;
   font-weight: 600;
   letter-spacing: .09em;
   text-transform: uppercase;
-  color: var(--faint);
+  color: var(--accent);
 }
 address { font-style: normal; color: var(--text); line-height: 1.6; }
 
