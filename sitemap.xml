@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://bektemir.github.io/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://bektemir.github.io/Ysmailov_CV.pdf</loc>
@@ -12,5 +12,17 @@
   </url>
   <url>
     <loc>https://bektemir.github.io/papers/Ysmailov_Non_Compete_Agreements.pdf</loc>
+  </url>
+  <url>
+    <loc>https://bektemir.github.io/papers/Atanassov_Lattanzio_Ysmailov_Strategic_Cash_Portfolio.pdf</loc>
+  </url>
+  <url>
+    <loc>https://bektemir.github.io/papers/Ysmailov_Catering_Demand_for_Income.pdf</loc>
+  </url>
+  <url>
+    <loc>https://bektemir.github.io/papers/Ysmailov_Costly_External_Finance.pdf</loc>
+  </url>
+  <url>
+    <loc>https://bektemir.github.io/papers/Ysmailov_Interest_Rates_Cash.pdf</loc>
   </url>
 </urlset>

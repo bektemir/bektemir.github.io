@@ -11,7 +11,7 @@ Live address (once published): **https://bektemir.github.io**
 | `index.html` | The whole site: intro, research, teaching, contact. Also holds the structured data (schema.org JSON-LD) that search engines and AI assistants read. |
 | `styles.css` | Design. Colours for light and dark mode are the variables at the top. |
 | `photo.jpg` | Headshot (square, 720 px). |
-| `papers/` | PDFs of the working papers linked from the site. |
+| `papers/` | PDFs linked from the site: working papers, and accepted manuscripts of the published papers (each carries a licence and DOI note at the top of page 1). |
 | `Ysmailov_CV.pdf` | Public CV, rebuilt by `update_cv.sh`. |
 | `update_cv.sh` | Rebuilds the public CV from your LaTeX source (and optionally publishes it). |
 | `llms.txt` | Plain-text summary of the site for AI assistants (the emerging `llms.txt` convention). |
