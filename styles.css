@@ -597,6 +597,69 @@ address { font-style: normal; color: var(--text); line-height: 1.6; }
   color: var(--faint);
 }
 
+/* ---------- Paper pages (papers/*.html) ---------- */
+
+.subpage .brand { visibility: visible; }
+
+.page {
+  width: 100%;
+  max-width: var(--page);
+  margin: 0 auto;
+  padding: 0 40px;
+}
+.page main { margin: 0 auto; padding-top: 44px; }
+
+.crumb { font-size: var(--fs-md); font-weight: 500; }
+.crumb a { color: var(--muted); }
+.crumb a::before { content: "\2190\00a0"; }
+.crumb a:hover { color: var(--accent); text-decoration: none; }
+
+.pp { padding-top: 30px; }
+.pp-title {
+  font-family: var(--serif);
+  font-size: 2.15rem;
+  line-height: 1.14;
+  letter-spacing: -.018em;
+  font-weight: 500;
+}
+.pp > .meta { margin-top: 14px; }
+.pp > .meta a { color: inherit; }
+.pp > .meta a:hover { color: var(--accent); }
+.pp > .actions { margin-top: 18px; }
+.pp > .actions .act { height: 36px; padding: 0 14px; font-size: var(--fs-md); border-radius: 8px; }
+.pp .act span { font-weight: 400; opacity: .8; margin-left: 4px; }
+.pp > .summary { margin-top: 30px; }
+
+.pp-section { margin-top: 40px; }
+.pp-section > .group { margin: 0 0 10px; }
+.pp-section p, .findings { line-height: 1.7; }
+
+.findings { margin: 0; padding-left: 1.15em; }
+.findings li + li { margin-top: 10px; }
+.findings li::marker { color: var(--faint); }
+
+.facts {
+  display: grid;
+  grid-template-columns: 7.5rem minmax(0, 1fr);
+  gap: 10px 24px;
+  margin: 0;
+  font-size: var(--fs-lg);
+  line-height: 1.6;
+}
+.facts dt { color: var(--muted); font-weight: 500; }
+.facts dd { margin: 0; }
+
+.cite { font-size: var(--fs-lg); overflow-wrap: anywhere; }
+.pp-section .bibpanel { margin-top: 14px; }
+
+.pp-note {
+  margin-top: 32px;
+  font-size: var(--fs-sm);
+  line-height: 1.6;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+
 /* ---------- Medium and small screens ---------- */
 
 @media (max-width: 960px) {
@@ -616,6 +679,8 @@ address { font-style: normal; color: var(--text); line-height: 1.6; }
   .sidebar h1 { margin-top: 0; }
   .links { display: flex; flex-wrap: wrap; }
   .about { padding-top: 32px; }
+  .page { padding: 0 28px; }
+  .page main { padding-top: 32px; }
 }
 
 @media (max-width: 640px) {
@@ -646,10 +711,17 @@ address { font-style: normal; color: var(--text); line-height: 1.6; }
   .courses .course { flex-basis: 100%; }
   .courses .dev { margin-left: 0; }
   .footer { flex-direction: column; gap: 4px; }
+
+  .page { padding: 0 20px; }
+  .pp-title { font-size: 1.7rem; }
+  .facts { grid-template-columns: 1fr; gap: 2px 0; }
+  .facts dd + dt { margin-top: 10px; }
 }
 
 @media (max-width: 400px) {
-  .brand { display: none; }
+  body:not(.subpage) .brand { display: none; }
+  .subpage .topbar nav a { display: none; }
+  .subpage .topbar-inner { justify-content: space-between; }
   .topbar-inner { justify-content: flex-end; }
 }
 

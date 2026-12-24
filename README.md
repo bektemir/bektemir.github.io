@@ -12,6 +12,7 @@ Live address (once published): **https://bektemir.github.io**
 | `styles.css` | Design. Colours for light and dark mode are the variables at the top. |
 | `photo.jpg` | Headshot (square, 720 px). |
 | `papers/` | PDFs linked from the site: working papers, and accepted manuscripts of the published papers (each carries a licence and DOI note at the top of page 1). |
+| `papers/*.html` | One page per paper: summary, abstract, key findings, data and method, citation. Each also carries the scholarly metadata (Google Scholar `citation_*` tags and JSON-LD) that indexes and AI assistants read. |
 | `Ysmailov_CV.pdf` | Public CV, rebuilt by `update_cv.sh`. |
 | `update_cv.sh` | Rebuilds the public CV from your LaTeX source (and optionally publishes it). |
 | `llms.txt` | Plain-text summary of the site for AI assistants (the emerging `llms.txt` convention). |
@@ -50,6 +51,7 @@ Before step 2, check `git status` shows no file you don't want public. `.gitigno
 Ask Claude Code, e.g. "add my new paper to the website" or "move the non-compete paper to publications". By hand:
 
 - **New or changed paper:** copy an existing `<article class="paper">` block in `index.html` and edit it. Give the `aria-controls` / `id` pairs a new short slug (e.g. `abs-newpaper`, `bib-newpaper`). Add the same paper to the JSON-LD block in the `<head>` and to `llms.txt`.
+- **Paper page:** copy an existing page in `papers/` (e.g. `papers/genai-fc-index.html`), edit the text, and update the `citation_*` tags and the JSON-LD block in its `<head>`. Keep the page in `papers/` next to its PDF (Google Scholar expects that). Link it from the paper's title in `index.html`, and add it to `llms.txt` and `sitemap.xml`.
 - **New working-paper PDF:** replace the file in `papers/` and keep the same file name, so old links keep working.
 - **Every update:** change "Last updated" in the footer and `<lastmod>` in `sitemap.xml`.
 - Then commit and push; GitHub Pages republishes within a minute.

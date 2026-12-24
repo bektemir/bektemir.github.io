@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GenAI-Based Index of Financial Constraints · Bektemir Ysmailov</title>
+  <meta name="description" content="I use a large language model to read firms’ 10-K disclosures and measure how hard it is for each firm to raise outside financing. The resulting GenAI FC Index captures information that existing constraint measures miss, and it outperforms text-based benchmarks in explaining firms’ equity and dividend decisions.">
+  <meta name="author" content="Bektemir Ysmailov">
+  <link rel="canonical" href="https://bektemir.github.io/papers/genai-fc-index.html">
+
+  <!-- Scholarly metadata (Google Scholar and other indexes) -->
+  <meta name="citation_title" content="GenAI-Based Index of Financial Constraints">
+  <meta name="citation_author" content="Ysmailov, Bektemir">
+  <meta name="citation_publication_date" content="2026/01/17">
+  <meta name="citation_technical_report_institution" content="Nazarbayev University">
+  <meta name="citation_pdf_url" content="https://bektemir.github.io/papers/Ysmailov_GenAI_FC_Index.pdf">
+  <meta name="citation_abstract_html_url" content="https://bektemir.github.io/papers/genai-fc-index.html">
+  <meta name="citation_language" content="en">
+  <meta name="citation_keywords" content="financial constraints, generative AI (GenAI), large language models (LLMs), textual analysis, MD&amp;A disclosures, corporate finance">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="GenAI-Based Index of Financial Constraints">
+  <meta property="og:description" content="I use a large language model to read firms’ 10-K disclosures and measure how hard it is for each firm to raise outside financing. The resulting GenAI FC Index captures information that existing constraint measures miss, and it outperforms text-based benchmarks in explaining firms’ equity and dividend decisions.">
+  <meta property="og:url" content="https://bektemir.github.io/papers/genai-fc-index.html">
+  <meta property="og:image" content="https://bektemir.github.io/photo.jpg">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="alternate" type="text/plain" href="../llms.txt" title="Plain-text summary for AI assistants">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap">
+  <link rel="stylesheet" href="../styles.css">
+
+  <script>
+    // Apply saved theme before first paint (no flash).
+    (function () {
+      document.documentElement.classList.add('js');
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "@id": "https://bektemir.github.io/papers/genai-fc-index.html#article",
+    "url": "https://bektemir.github.io/papers/genai-fc-index.html",
+    "mainEntityOfPage": "https://bektemir.github.io/papers/genai-fc-index.html",
+    "headline": "GenAI-Based Index of Financial Constraints",
+    "name": "GenAI-Based Index of Financial Constraints",
+    "author": [
+      {
+        "@type": "Person",
+        "@id": "https://bektemir.github.io/#person",
+        "name": "Bektemir Ysmailov",
+        "url": "https://bektemir.github.io/"
+      }
+    ],
+    "abstract": "I construct a new measure of financial constraints by applying a large language model to narrative disclosures in firms’ Management’s Discussion and Analysis from Form 10-K filings. The model evaluates each filing as a finance expert and classifies the firm’s external financing difficulty on an ordered scale, producing the GenAI FC Index. The index captures contextual signals, such as nuanced liquidity discussions, that traditional accounting-based and prior text-based proxies often miss. It behaves sensibly in both the time series and cross-section and shows only moderate correlations with existing measures, indicating that it contains distinct information. Behavioral tests reveal that firms classified as constrained recycle far less equity and are substantially more likely to omit dividends, and less likely to initiate or increase them. Across these settings, the GenAI FC Index consistently outperforms benchmark text-based measures. The results demonstrate that generative AI can extract economically meaningful information about firms’ financing frictions at scale.",
+    "description": "I use a large language model to read firms’ 10-K disclosures and measure how hard it is for each firm to raise outside financing. The resulting GenAI FC Index captures information that existing constraint measures miss, and it outperforms text-based benchmarks in explaining firms’ equity and dividend decisions.",
+    "keywords": "financial constraints, generative AI (GenAI), large language models (LLMs), textual analysis, MD&A disclosures, corporate finance",
+    "inLanguage": "en",
+    "encoding": {
+      "@type": "MediaObject",
+      "contentUrl": "https://bektemir.github.io/papers/Ysmailov_GenAI_FC_Index.pdf",
+      "encodingFormat": "application/pdf"
+    },
+    "creativeWorkStatus": "Working paper",
+    "sameAs": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5902082"
+  }
+  </script>
+</head>
+
+<body class="subpage">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../">Bektemir Ysmailov</a>
+      <nav aria-label="Sections">
+        <a href="../#research">Research</a>
+        <a href="../#teaching">Teaching</a>
+        <a href="../#contact">Contact</a>
+        <button class="theme-toggle" type="button" aria-label="Switch between light and dark theme" title="Switch theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 14.6A8.4 8.4 0 0 1 9.4 3.8a8.4 8.4 0 1 0 10.8 10.8z"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page">
+    <main id="main">
+      <p class="crumb"><a href="../#research">All papers</a></p>
+
+      <article class="pp">
+      <p class="kicker">Working paper</p>
+      <h1 class="pp-title">GenAI-Based Index of Financial Constraints</h1>
+      <p class="meta"><a href="../">Bektemir Ysmailov</a></p>
+      <div class="actions">
+        <a class="act act-strong" href="Ysmailov_GenAI_FC_Index.pdf">Read the paper <span>(PDF)</span></a>
+        <a class="act" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5902082">SSRN</a>
+      </div>
+
+      <p class="summary">I use a large language model to read firms’ 10-K disclosures and measure how hard it is for each firm to raise outside financing. The resulting GenAI FC Index captures information that existing constraint measures miss, and it outperforms text-based benchmarks in explaining firms’ equity and dividend decisions.</p>
+
+      <section class="pp-section" aria-labelledby="abstract-h">
+        <h2 class="group" id="abstract-h">Abstract</h2>
+        <p>I construct a new measure of financial constraints by applying a large language model to narrative disclosures in firms’ Management’s Discussion and Analysis from Form 10-K filings. The model evaluates each filing as a finance expert and classifies the firm’s external financing difficulty on an ordered scale, producing the GenAI FC Index. The index captures contextual signals, such as nuanced liquidity discussions, that traditional accounting-based and prior text-based proxies often miss. It behaves sensibly in both the time series and cross-section and shows only moderate correlations with existing measures, indicating that it contains distinct information. Behavioral tests reveal that firms classified as constrained recycle far less equity and are substantially more likely to omit dividends, and less likely to initiate or increase them. Across these settings, the GenAI FC Index consistently outperforms benchmark text-based measures. The results demonstrate that generative AI can extract economically meaningful information about firms’ financing frictions at scale.</p>
+      </section>
+
+      <section class="pp-section" aria-labelledby="findings-h">
+        <h2 class="group" id="findings-h">Key findings</h2>
+        <ul class="findings">
+          <li>The GenAI FC Index places each firm-year in one of five ordered categories of external financing difficulty, from “no difficulties” to “severe difficulties”, and maps them to a score from −1 to 1. The model gives a one-sentence justification for every classification.</li>
+          <li>The index rises sharply after September 11 and during the 2008–2009 Global Financial Crisis. Firms it classifies as constrained are smaller, younger, more levered, more likely to report losses, and less likely to pay dividends.</li>
+          <li>Its within-year rank correlations with the Hoberg–Maksimovic text-based measures and the SA, WW and KZ indexes are only about 0.18 to 0.24, so it carries information that those measures do not.</li>
+          <li>In equity-recycling tests, unconstrained firms pay out more than four times as much per dollar of equity raised as constrained firms (coefficients of 0.031 versus 0.007 over 1997–2022).</li>
+          <li>Firms classified as constrained are more likely to omit dividends and less likely to initiate or increase them in the following year. The Hoberg–Maksimovic classifications show weaker or no such relationships.</li>
+        </ul>
+      </section>
+
+      <section class="pp-section" aria-labelledby="data-h">
+        <h2 class="group" id="data-h">Data and method</h2>
+        <dl class="facts">
+          <dt>Sample</dt>
+          <dd>U.S. firms in Compustat, 1997–2022, excluding utilities and financial institutions</dd>
+          <dt>Text</dt>
+          <dd>Management’s Discussion and Analysis (MD&amp;A) sections of Form 10-K filings</dd>
+          <dt>Model</dt>
+          <dd>OpenAI gpt-4o-mini-2024-07-18, prompted to read each filing as a finance expert</dd>
+          <dt>Benchmark</dt>
+          <dd>Text-based constraint measures of Hoberg and Maksimovic (2015)</dd>
+          <dt>Data</dt>
+          <dd>The index will be posted on this site when the paper is published</dd>
+          <dt>Keywords</dt>
+          <dd>financial constraints, generative AI (GenAI), large language models (LLMs), textual analysis, MD&amp;A disclosures, corporate finance</dd>
+          <dt>JEL codes</dt>
+          <dd>G30, G32, M41, C81</dd>
+        </dl>
+      </section>
+
+      <section class="pp-section" aria-labelledby="cite-h">
+        <h2 class="group" id="cite-h">How to cite</h2>
+        <p class="cite">Ysmailov, B. (2026). GenAI-Based Index of Financial Constraints. Working paper. <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5902082">https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5902082</a></p>
+        <div class="bibpanel">
+<pre>@unpublished{ysmailov2026genai,
+  author = {Ysmailov, Bektemir},
+  title  = {GenAI-Based Index of Financial Constraints},
+  note   = {Working paper},
+  year   = {2026},
+  url    = {https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5902082}
+}</pre>
+        </div>
+      </section>
+      <p class="pp-note">Version of January 17, 2026.</p>
+      </article>
+
+      <footer class="footer">
+        <p>© 2026 Bektemir Ysmailov</p>
+        <p><a href="../">bektemir.github.io</a></p>
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    // Theme toggle
+    (function () {
+      var root = document.documentElement;
+      var btn = document.querySelector('.theme-toggle');
+      function current() {
+        return root.dataset.theme ||
+          (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      }
+      btn.addEventListener('click', function () {
+        var next = current() === 'dark' ? 'light' : 'dark';
+        root.dataset.theme = next;
+        try { localStorage.setItem('theme', next); } catch (e) {}
+      });
+    })();
+
+    // Hairline under the top bar once the page scrolls
+    (function () {
+      var bar = document.querySelector('.topbar');
+      function onScroll() { bar.classList.toggle('scrolled', window.scrollY > 8); }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+    })();
+
+    // Copy button for the BibTeX entry
+    document.querySelectorAll('.bibpanel').forEach(function (panel) {
+      if (!navigator.clipboard) return;
+      var pre = panel.querySelector('pre');
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'copy';
+      b.textContent = 'Copy';
+      b.addEventListener('click', function () {
+        navigator.clipboard.writeText(pre.textContent).then(function () {
+          b.textContent = 'Copied';
+          setTimeout(function () { b.textContent = 'Copy'; }, 1600);
+        });
+      });
+      panel.appendChild(b);
+    });
+  </script>
+</body>
+</html>
