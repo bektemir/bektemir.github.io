@@ -21,14 +21,14 @@
   --sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
 
-  /* Type scale: use only these sizes */
-  --fs-xs: .75rem;      /* 12px  pills, tags, BibTeX, copy button */
-  --fs-sm: .8125rem;    /* 13px  labels, paper buttons, awards, footer */
-  --fs-md: .875rem;     /* 14px  sidebar buttons, nav, course level */
-  --fs-lg: .9375rem;    /* 15px  role, paper meta, abstracts */
-  --fs-course: 1.125rem;/* 18px  course names, brand */
-  --fs-lead: 1.2rem;    /* 19px  bio, featured summary */
-  --fs-title: 1.25rem;  /* 20px  paper titles */
+  /* Type rules
+     Serif: names, headings and titles only. Sans: everything that is read.
+     Mono: BibTeX only. Weights: 400 and 500 only.
+     Use only these sizes, plus the page headings set below. */
+  --fs-sm: .875rem;     /* 14px  labels, buttons, awards, tags, notes, footer */
+  --fs-body: 1rem;      /* 16px  body text, abstracts, paper meta, facts */
+  --fs-lead: 1.125rem;  /* 18px  bio, opening paragraphs, course names, brand */
+  --fs-title: 1.25rem;  /* 20px  paper titles in lists */
 
   --page: 1160px;      /* overall page width */
   --sidebar: 268px;    /* left column */
@@ -84,7 +84,7 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--text);
-  font: 400 16.5px/1.65 var(--sans);
+  font: 400 var(--fs-body)/1.65 var(--sans);
   font-feature-settings: "cv11", "ss01";
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
@@ -106,6 +106,7 @@ a:hover { color: var(--accent-hover); text-decoration: underline; text-underline
 h1, h2, h3, h4 { margin: 0; font-weight: 500; }
 p { margin: 0; }
 i { font-style: italic; }
+.nb { white-space: nowrap; }
 
 /* ---------- Page layout ---------- */
 
@@ -161,7 +162,7 @@ main {
 
 .brand {
   font-family: var(--serif);
-  font-size: var(--fs-course);
+  font-size: var(--fs-lead);
   font-weight: 500;
   color: var(--text);
   letter-spacing: -.005em;
@@ -176,7 +177,7 @@ main {
   display: flex;
   align-items: center;
   gap: 22px;
-  font-size: var(--fs-md);
+  font-size: var(--fs-sm);
 }
 .topbar nav a { color: var(--muted); font-weight: 500; }
 .topbar nav a:hover { color: var(--text); text-decoration: none; }
@@ -237,7 +238,7 @@ main {
 
 .role {
   margin-top: 10px;
-  font-size: var(--fs-lg);
+  font-size: var(--fs-body);
   font-weight: 500;
   line-height: 1.45;
 }
@@ -252,7 +253,7 @@ main {
   list-style: none;
 }
 .tags li {
-  font-size: var(--fs-xs);
+  font-size: var(--fs-sm);
   font-weight: 500;
   color: var(--accent);
   background: var(--accent-soft);
@@ -281,7 +282,7 @@ main {
   border-radius: 8px;
   background: var(--surface);
   color: var(--text);
-  font-size: var(--fs-md);
+  font-size: var(--fs-sm);
   font-weight: 500;
   white-space: nowrap;
   transition: border-color .15s ease, background .15s ease, color .15s ease;
@@ -298,12 +299,10 @@ main {
   padding-top: 49px;
 }
 .bio {
-  font-family: var(--serif);
   font-size: var(--fs-lead);
   line-height: 1.6;
   color: var(--text);
 }
-.bio i { font-style: italic; }
 
 /* ---------- Sections ---------- */
 
@@ -327,9 +326,9 @@ main {
 .label {
   font-family: var(--sans);
   font-size: var(--fs-sm);
-  font-weight: 600;
+  font-weight: 500;
   line-height: 1.5;
-  letter-spacing: .09em;
+  letter-spacing: .06em;
   text-transform: uppercase;
   color: var(--accent);
 }
@@ -357,10 +356,10 @@ main {
 
 .meta {
   margin-top: 5px;
-  font-size: var(--fs-lg);
+  font-size: var(--fs-body);
   color: var(--muted);
 }
-.meta .venue { color: var(--text); font-weight: 500; }
+.meta .venue { color: var(--text); }
 
 .award {
   display: inline-block;
@@ -378,10 +377,10 @@ main {
 .award-block {
   display: block;
   padding: 10px 14px;
-  font-size: var(--fs-md);
+  font-size: var(--fs-sm);
   font-weight: 400;
 }
-.award-block strong { font-weight: 600; }
+.award-block strong { font-weight: 500; }
 
 /* Featured paper card */
 .featured {
@@ -403,20 +402,17 @@ main {
 
 .kicker { margin-bottom: 8px; }
 
-.featured .paper-title { font-size: 1.6rem; line-height: 1.22; letter-spacing: -.01em; }
-
 /* Plain-language summary shown in place of the full abstract */
 .summary {
   margin-top: 14px;
-  font-family: var(--serif);
   font-size: var(--fs-lead);
-  line-height: 1.55;
+  line-height: 1.6;
   color: var(--text);
 }
 
 .abstract {
   margin-top: 16px;
-  font-size: var(--fs-lg);
+  font-size: var(--fs-body);
   line-height: 1.7;
   color: var(--text);
 }
@@ -429,7 +425,7 @@ main {
 }
 .presented span {
   margin-right: 6px;
-  font-weight: 600;
+  font-weight: 500;
   color: var(--text);
 }
 
@@ -462,12 +458,12 @@ main {
   border-color: var(--accent);
   background: var(--accent);
   color: var(--bg);
-  font-weight: 600;
+  font-weight: 500;
 }
-.act-primary span { font-weight: 500; opacity: .8; margin-left: 4px; }
+.act-primary span { font-weight: 400; opacity: .8; margin-left: 4px; }
 .act-primary:hover { background: var(--accent-hover); border-color: var(--accent-hover); color: var(--bg); }
 .featured .actions { margin-top: 18px; }
-.featured .act { height: 36px; padding: 0 14px; font-size: var(--fs-md); border-radius: 8px; }
+.featured .act { height: 36px; padding: 0 14px; font-size: var(--fs-sm); border-radius: 8px; }
 
 .toggle { display: none; }
 .js .toggle { display: inline-flex; }
@@ -490,7 +486,7 @@ main {
 /* Expandable panels */
 .panel {
   margin-top: 14px;
-  font-size: var(--fs-lg);
+  font-size: var(--fs-body);
   line-height: 1.7;
 }
 .js .panel:not(.open) { display: none; }
@@ -501,11 +497,12 @@ main {
 .bibpanel pre {
   margin: 0;
   padding: 14px 16px;
-  overflow-x: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
   border: 1px solid var(--rule);
   border-radius: 8px;
   background: var(--accent-soft);
-  font: var(--fs-xs)/1.6 var(--mono);
+  font: var(--fs-sm)/1.6 var(--mono);
   color: var(--text);
 }
 .copy {
@@ -517,7 +514,7 @@ main {
   border-radius: 6px;
   background: var(--surface);
   color: var(--muted);
-  font: 500 var(--fs-xs)/1 var(--sans);
+  font: 500 var(--fs-sm)/1 var(--sans);
   cursor: pointer;
 }
 .copy:hover { color: var(--accent); border-color: var(--accent); }
@@ -540,11 +537,11 @@ main {
 .courses li:last-child { border-bottom: 0; }
 .course {
   font-family: var(--serif);
-  font-size: var(--fs-course);
+  font-size: var(--fs-lead);
   font-weight: 500;
 }
 .lvl {
-  font-size: var(--fs-md);
+  font-size: var(--fs-sm);
   color: var(--muted);
 }
 .dev {
@@ -552,7 +549,7 @@ main {
   padding: 1px 8px;
   border: 1px solid var(--rule);
   border-radius: 999px;
-  font-size: var(--fs-xs);
+  font-size: var(--fs-sm);
   font-weight: 500;
   line-height: 1.5;
   color: var(--muted);
@@ -609,7 +606,7 @@ address { font-style: normal; color: var(--text); line-height: 1.6; }
 }
 .page main { margin: 0 auto; padding-top: 44px; }
 
-.crumb { font-size: var(--fs-md); font-weight: 500; }
+.crumb { font-size: var(--fs-sm); font-weight: 500; }
 .crumb a { color: var(--muted); }
 .crumb a::before { content: "\2190\00a0"; }
 .crumb a:hover { color: var(--accent); text-decoration: none; }
@@ -626,7 +623,7 @@ address { font-style: normal; color: var(--text); line-height: 1.6; }
 .pp > .meta a { color: inherit; }
 .pp > .meta a:hover { color: var(--accent); }
 .pp > .actions { margin-top: 18px; }
-.pp > .actions .act { height: 36px; padding: 0 14px; font-size: var(--fs-md); border-radius: 8px; }
+.pp > .actions .act { height: 36px; padding: 0 14px; font-size: var(--fs-sm); border-radius: 8px; }
 .pp .act span { font-weight: 400; opacity: .8; margin-left: 4px; }
 .pp > .summary { margin-top: 30px; }
 
@@ -643,14 +640,27 @@ address { font-style: normal; color: var(--text); line-height: 1.6; }
   grid-template-columns: 7.5rem minmax(0, 1fr);
   gap: 10px 24px;
   margin: 0;
-  font-size: var(--fs-lg);
+  font-size: var(--fs-body);
   line-height: 1.6;
 }
 .facts dt { color: var(--muted); font-weight: 500; }
 .facts dd { margin: 0; }
 
-.cite { font-size: var(--fs-lg); overflow-wrap: anywhere; }
-.pp-section .bibpanel { margin-top: 14px; }
+.cite { font-size: var(--fs-body); overflow-wrap: anywhere; }
+.bib { margin-top: 14px; }
+.bib summary { width: fit-content; list-style: none; }
+.bib summary::-webkit-details-marker { display: none; }
+.bib summary::after {
+  content: "";
+  width: 6px; height: 6px;
+  margin-left: 7px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: translateY(-2px) rotate(45deg);
+}
+.bib[open] summary { color: var(--accent); border-color: var(--accent); background: var(--accent-soft); }
+.bib[open] summary::after { transform: translateY(1px) rotate(-135deg); }
+.bib .bibpanel { margin-top: 10px; }
 
 .pp-note {
   margin-top: 32px;
@@ -684,21 +694,16 @@ address { font-style: normal; color: var(--text); line-height: 1.6; }
 }
 
 @media (max-width: 640px) {
-  body { font-size: 16px; }
   .topbar-inner, .layout { padding: 0 20px; }
   .topbar nav { gap: 14px; }
-  .topbar nav a { font-size: var(--fs-sm); }
   .brand { font-size: 1rem; }
 
   .sidebar { grid-template-columns: 1fr; padding-top: 32px; }
   .portrait { width: 116px; height: 116px; margin-bottom: 20px; }
   .sidebar h1 { font-size: 2rem; }
   .links { display: grid; grid-template-columns: 1fr 1fr; }
-  .bio { font-size: var(--fs-course); }
 
   .featured { padding: 22px 20px; border-radius: 12px; }
-  .featured .paper-title { font-size: 1.4rem; }
-  .summary { font-size: var(--fs-course); }
   .contact { grid-template-columns: 1fr; }
   /* Every course: title on line 1, level + "Developed" tag on line 2 */
   .courses li,
@@ -735,7 +740,7 @@ address { font-style: normal; color: var(--text); line-height: 1.6; }
   .layout { display: block; }
   .sidebar { position: static; }
   .js .panel:not(.open):not(.bibpanel) { display: block; }
-  .bibpanel { display: none !important; }
+  .bibpanel, .bib { display: none !important; }
   body { background: #fff; color: #000; }
   .featured { box-shadow: none; }
 }

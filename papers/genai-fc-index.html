@@ -30,7 +30,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;1,400&family=Newsreader:opsz,wght@6..72,500&display=swap">
   <link rel="stylesheet" href="../styles.css">
 
   <script>
@@ -107,11 +107,11 @@
         <a class="act" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5902082">SSRN</a>
       </div>
 
-      <p class="summary">I use a large language model to read firms’ 10-K disclosures and measure the difficulty of accessing external financing for each firm. The resulting GenAI FC Index is only moderately correlated with existing constraint measures, so it captures information that they often miss. In validation tests, unconstrained firms increase payouts more than four times as much per dollar of equity raised as constrained firms, and constrained firms are more likely to omit dividends and less likely to initiate or increase them. The index outperforms text-based benchmarks in these tests.</p>
+      <p class="summary">I use a large language model to read firms’ <span class="nb">10-K</span> disclosures and measure the difficulty of accessing external financing for each firm. The resulting GenAI FC Index is only moderately correlated with existing constraint measures, so it captures information that they often miss. In validation tests, unconstrained firms increase payouts more than four times as much per dollar of equity raised as constrained firms, and constrained firms are more likely to omit dividends and less likely to initiate or increase them. The index outperforms text-based benchmarks in these tests.</p>
 
       <section class="pp-section" aria-labelledby="abstract-h">
         <h2 class="group" id="abstract-h">Abstract</h2>
-        <p>I construct a new measure of financial constraints by applying a large language model to narrative disclosures in firms’ Management’s Discussion and Analysis from Form 10-K filings. The model evaluates each filing as a finance expert and classifies the firm’s external financing difficulty on an ordered scale, producing the GenAI FC Index. The index captures contextual signals, such as nuanced liquidity discussions, that traditional accounting-based and prior text-based proxies often miss. It behaves sensibly in both the time series and cross-section and shows only moderate correlations with existing measures, indicating that it contains distinct information. Behavioral tests reveal that firms classified as constrained recycle far less equity and are substantially more likely to omit dividends, and less likely to initiate or increase them. Across these settings, the GenAI FC Index consistently outperforms benchmark text-based measures. The results demonstrate that generative AI can extract economically meaningful information about firms’ financing frictions at scale.</p>
+        <p>I construct a new measure of financial constraints by applying a large language model to narrative disclosures in firms’ Management’s Discussion and Analysis from Form <span class="nb">10-K</span> filings. The model evaluates each filing as a finance expert and classifies the firm’s external financing difficulty on an ordered scale, producing the GenAI FC Index. The index captures contextual signals, such as nuanced liquidity discussions, that traditional accounting-based and prior text-based proxies often miss. It behaves sensibly in both the time series and cross-section and shows only moderate correlations with existing measures, indicating that it contains distinct information. Behavioral tests reveal that firms classified as constrained recycle far less equity and are substantially more likely to omit dividends, and less likely to initiate or increase them. Across these settings, the GenAI FC Index consistently outperforms benchmark text-based measures. The results demonstrate that generative AI can extract economically meaningful information about firms’ financing frictions at scale.</p>
       </section>
 
       <section class="pp-section" aria-labelledby="findings-h">
@@ -132,7 +132,7 @@
           <dt>Sample</dt>
           <dd>U.S. firms in Compustat, 1997–2022, excluding utilities, financial institutions and quasi-public firms</dd>
           <dt>Text</dt>
-          <dd>Management’s Discussion and Analysis (MD&amp;A) sections of Form 10-K filings</dd>
+          <dd>Management’s Discussion and Analysis (MD&amp;A) sections of Form <span class="nb">10-K</span> filings</dd>
           <dt>Model</dt>
           <dd>OpenAI gpt-4o-mini-2024-07-18, prompted to read each filing as a finance expert</dd>
           <dt>Benchmark</dt>
@@ -149,7 +149,9 @@
       <section class="pp-section" aria-labelledby="cite-h">
         <h2 class="group" id="cite-h">How to cite</h2>
         <p class="cite">Ysmailov, B. (2026). GenAI-Based Index of Financial Constraints. Working paper. <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5902082">https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5902082</a></p>
-        <div class="bibpanel">
+        <details class="bib">
+          <summary class="act">BibTeX</summary>
+          <div class="bibpanel">
 <pre>@unpublished{ysmailov2026genai,
   author = {Ysmailov, Bektemir},
   title  = {GenAI-Based Index of Financial Constraints},
@@ -157,7 +159,8 @@
   year   = {2026},
   url    = {https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5902082}
 }</pre>
-        </div>
+          </div>
+        </details>
       </section>
       <p class="pp-note">Version of January 17, 2026.</p>
       </article>
