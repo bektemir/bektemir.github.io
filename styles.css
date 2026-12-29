@@ -417,19 +417,6 @@ main {
   color: var(--text);
 }
 
-.presented {
-  margin-top: 14px;
-  font-size: var(--fs-sm);
-  color: var(--muted);
-  line-height: 1.55;
-}
-/* The label only: other spans inside the list keep the list style */
-.presented > span:first-child {
-  margin-right: 6px;
-  font-weight: 500;
-  color: var(--text);
-}
-
 /* Action row */
 .actions {
   display: flex;
