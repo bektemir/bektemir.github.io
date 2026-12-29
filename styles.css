@@ -360,15 +360,17 @@ main {
   color: var(--muted);
 }
 .meta .venue { color: var(--text); }
-/* Co-authors' university pages: quiet underlined links */
-.meta a[href^="http"] {
+/* Co-authors' university pages and my university profile: quiet underlined links */
+.meta a[href^="http"],
+.role a {
   color: inherit;
   text-decoration: underline;
   text-decoration-color: var(--faint);
   text-decoration-thickness: 1px;
   text-underline-offset: 3px;
 }
-.meta a[href^="http"]:hover { color: var(--accent); text-decoration-color: currentColor; }
+.meta a[href^="http"]:hover,
+.role a:hover { color: var(--accent); text-decoration-color: currentColor; }
 
 .award {
   display: inline-block;
